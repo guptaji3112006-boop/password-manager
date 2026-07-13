@@ -8,6 +8,8 @@ const Hero = () => {
   const passwordref = useRef();
   const [form, setform] = useState({ site: "", username: "", password: "" });
   const [passwordArray, setpasswordArray] = useState([]);
+  
+  
   useEffect(() => {
     let passwords = localStorage.getItem("passwords");
 
@@ -257,7 +259,7 @@ const Hero = () => {
                         <td className="px-3 py-3 text-center sm:px-6">
                           <div className="flex min-w-0 items-center justify-center gap-2">
                             <span className="min-w-0 break-all text-sm sm:text-base">
-                              <a href={item.site}>{item.site}</a>
+                              <a href={item.site} target="_blank" rel="noopener noreferrer">{item.site}</a>
                             </span>
                             <lord-icon
                               onClick={() => copyText(item.site)}
