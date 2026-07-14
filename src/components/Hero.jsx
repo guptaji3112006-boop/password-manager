@@ -56,8 +56,18 @@ const Hero = () => {
         JSON.stringify([...passwordArray, { ...form, id: uuidv4() }]),
       );
       setform({ site: "", username: "", password: "" });
+      toast.success("Password saved successfully.", {
+        position: "top-right",
+        autoClose: 2000,
+        hideProgressBar: false,
+        closeOnClick: true,
+        pauseOnHover: true,
+        draggable: true,
+        progress: undefined,
+        theme: "dark",
+      });
     } else {
-      toast.error("Error : lenght must be > 3", {
+      toast.error("Error : length must be > 3", {
         position: "top-right",
         autoClose: 2000,
         hideProgressBar: false,
